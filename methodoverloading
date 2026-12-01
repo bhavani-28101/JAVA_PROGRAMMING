@@ -1,0 +1,30 @@
+class methodoverloading {
+    public static void main(String args[]){
+        double z=sum(3.0,4.09,7.09);
+        int x=sum(3,4);
+        System.out.println(x);
+        System.out.println(z);
+        System.out.println(sum(3.00,4.090,4.06));
+        System.out.println(sum(0.20,8.23003,7));
+        System.out.println(sum(0.20,8.23003,7));
+    }
+    static int sum(int x,int y){
+        System.out.println("method 1");
+        return x+y;
+    }
+    static int sum(int x,int y,int z){
+        return x+y+z;
+    }
+    static double sum(double x,double y){
+        return x+y;
+    }
+    static double sum(double x,double y,double z){
+        return x+y+z;
+    }
+    static double sum(double x,double y,int z){
+       return x+y+z;
+    }
+    static double sum(float x,float y,int z){
+       return x+y+z;
+    }
+}
